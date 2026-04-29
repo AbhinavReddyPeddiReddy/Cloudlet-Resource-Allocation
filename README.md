@@ -136,6 +136,3 @@ There is no end-to-end runner in this workspace. If you want a runnable pipeline
 - Document dataset schemas and remove malformed legacy files.
 - Add a small runner script and a requirements file.
 
-## License
-
-No license file is currently present in the root. The archived ZIP includes a LICENSE file; confirm which license applies before publishing.
